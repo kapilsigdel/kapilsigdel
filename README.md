@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Kapil Chandra Sigdel 👋</h1>
+<p align="center">Electrical Engineering Student · University of Texas at Arlington</p>
 
-<!--
-**kapilsigdel/kapilsigdel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.S. in Electrical Engineering — May 2029
+- Honors College
+- Student Technical Assistant at UTA OIT
+- Seeking Summer 2027 internships
+
+### Technical skills
+
+| Programming | Embedded systems | Engineering tools | Engineering fundamentals |
+| :--- | :--- | :--- | :--- |
+| C | MSP430 | LabVIEW | Circuit Analysis |
+
+### Engineering interests
+
+- Analog and mixed-signal circuits
+- Semiconductor design
+- AI hardware and neuromorphic computing
+- Embedded systems
+
+### Currently learning
+
+- LTspice circuit simulation
+- Spiking neural networks
+
+### Projects
+
+Building an engineering portfolio through circuit simulations, embedded systems exercises and independent study.
+
+---
+
+<p align="center"><em>Learning by building, testing, and improving.</em></p>
