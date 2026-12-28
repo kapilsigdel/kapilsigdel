@@ -30,7 +30,11 @@
 
 ### Projects
 
-Building an engineering portfolio through circuit simulations, embedded systems exercises and independent study.
+[**EE 1106 lab portfolio**](https://github.com/kapilsigdel/kapilsigdel/tree/main/EE1106) · Spring 2026
+
+- Programmed an MSP430FR2433 for light sensing, PWM color control and UART communication.
+- Measured solar panel power output and tested RC filters, resistor networks and NAND gates.
+- Built a temperature converter and array processing tools in LabVIEW.
 
 ---
 
